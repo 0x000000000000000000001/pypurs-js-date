@@ -1,0 +1,53 @@
+package:
+  name: js-date
+  dependencies:
+    - effect
+    - exceptions
+    - foreign
+    - prelude
+  test:
+    main: Test.Main
+    dependencies:
+      - assert
+      - console
+      - datetime
+      - either
+      - enums
+      - maybe
+      - numbers
+      - partial
+      - transformers
+workspace:
+  packageSet:
+    registry: 77.10.1
+  extraPackages:
+    assert:
+      git: "https://github.com/0x000000000000000000001/pypurs-assert.git"
+      ref: "main"
+    console:
+      git: "https://github.com/0x000000000000000000001/pypurs-console.git"
+      ref: "main"
+    datetime:
+      git: "https://github.com/0x000000000000000000001/pypurs-datetime.git"
+      ref: "main"
+    effect:
+      git: "https://github.com/0x000000000000000000001/pypurs-effect.git"
+      ref: "main"
+    enums:
+      git: "https://github.com/0x000000000000000000001/pypurs-enums.git"
+      ref: "main"
+    exceptions:
+      git: "https://github.com/0x000000000000000000001/pypurs-exceptions.git"
+      ref: "main"
+    foreign:
+      git: "https://github.com/0x000000000000000000001/pypurs-foreign.git"
+      ref: "main"
+    numbers:
+      git: "https://github.com/0x000000000000000000001/pypurs-numbers.git"
+      ref: "main"
+    partial:
+      git: "https://github.com/0x000000000000000000001/pypurs-partial.git"
+      ref: "main"
+    prelude:
+      git: "https://github.com/0x000000000000000000001/pypurs-prelude.git"
+      ref: "main"
